@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corinthians - O Time do Povo</title>
+    <style>
+        /* Reset e Cores Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #1a1a1a;
+        }
+
+        /* Navegação */
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid #333;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ccc;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=2000') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+
+        .btn-cta {
+            background-color: #fff;
+            color: #000;
+            padding: 10px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn-cta:hover {
+            background-color: #000;
+            color: #fff;
+            border: 1px solid #fff;
+        }
+
+        /* Seções de Conteúdo */
+        .container {
+            padding: 50px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            border-bottom: 2px solid #000;
+            display: inline-block;
+            width: 100%;
+            padding-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* Rodapé */
+        footer {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SCCP 1910</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#titulos">Títulos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>Vai Corinthians!</h1>
+        <p>Bem-vindo ao portal do Time do Povo.</p>
+        <br>
+        <a href="#historia" class="btn-cta">Conheça nossa história</a>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title" id="historia">Nossa Identidade</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>O Início</h3>
+                <p>Fundado em 1910 por operários, o Corinthians nasceu para ser o clube dos excluídos.</p>
+            </div>
+            <div class="card">
+                <h3>A Fiel</h3>
+                <p>Mais que uma torcida, um estado de espírito que nunca abandona o time.</p>
+            </div>
+            <div class="card">
+                <h3>Neo Química Arena</h3>
+                <p>Nossa casa, onde a mística alvinegra ganha vida a cada jogo.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="titulos" style="margin-top: 60px;">Grandes Conquistas</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Mundial de Clubes</h3>
+                <p>2000 e 2012</p>
+            </div>
+            <div class="card">
+                <h3>Libertadores</h3>
+                <p>Invictos em 2012</p>
+            </div>
+            <div class="card">
+                <h3>Brasileirão</h3>
+                <p>7 vezes campeão nacional</p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contato">
+        <p>&copy; 2026 - Fan Site Corinthians | Desenvolvido por um Louco do Bando</p>
+    </footer>
+
+</body>
+</html>
